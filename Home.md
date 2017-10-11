@@ -53,3 +53,19 @@ Arriver à gérer les exceptions : comment communiquer quand on est dans un cas 
 * Lien de réponse dans les messages
 * Lien vers une FAQ
 
+
+***
+
+Je viens de payer mon cours en ligne. La procédure a bien fonctionné.
+
+Toutefois, sur la page "Gérer mes inscriptions", quand on cherche à payer, on lit "En attente de paiement", et juste un bouton "Annuler".
+
+Ca donne l'impression qu'il faut attendre des instructions avant de payer.
+
+On attendrait plutôt un bouton "Payer mon cours" (ou quelques mots d'explication "vous pouvez payer en allant sur la page...")
+
+En fait il faut aller à "Récapitulatif", mais ca ne semble pas très logique. Ou alors changer le titre "Récapitulatif" en "Paiement" ou "Gérer mes paiements".
+
+De même, après inscription, on attendrait quelques explications sur ce qui va se passer, validation par les profs etc. sinon on a vraiment l'impression que quelque chose n'a pas marché.
+
+Autre remarque : des info bulles explicatives (balise "title") quand on se déplace sur les titres des menus clarifieraient déjà bien les choses, parce que "Récapitulatif" c'est vraiment pas parlant.
